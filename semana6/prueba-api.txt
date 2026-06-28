@@ -1,0 +1,6 @@
+Cuando el servidor recibe una petición POST, responde con un objeto JSON que confirma la recepción de los datos enviados por el cliente. En este caso, el servidor devuelve un estado como “Datos recibidos”, junto con la información enviada en la solicitud, como el nombre y el mensaje. En este caso la respuesta fue la siguiente:
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}

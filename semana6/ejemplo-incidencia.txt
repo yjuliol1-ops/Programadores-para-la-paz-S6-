@@ -1,0 +1,5 @@
+Ejemplo de JSON:
+{
+  "tipo": "Basuras",
+  "descripcion": "Hay acumulación de basura en el parque principal desde hace varios días."
+}
